@@ -1,0 +1,8 @@
+Host bitbucket.org
+  AddKeysToAgent yes
+  IdentityFile ~/{bitbucket_work}
+Host github-deepthi2001
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/github_deepthi2001
+  IdentitiesOnly yes
